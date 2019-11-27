@@ -7,7 +7,7 @@
 It is a XHR plugin that works in specific features for Vue.js 2.x and and above versions. It has many similar features with `jQuery`'s `ajax()` and `Angular`'s `$http()`.
 
 It allows you to write more tidy code by solving many of the most common features used by developers in the core.  
-Some examples:
+ Here are a few examples:
 
 ### Prevent Duplicate Requests
 One of the most common problems is the problem of sending dublicate requests at the same time. Vue.js Ajax solve it easily. 
