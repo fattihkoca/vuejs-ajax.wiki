@@ -23,6 +23,8 @@ This setting provides protection against CSRF attacks. You can find more informa
 ### Component Shifter
 There is also `Component Shifter` which solves a different task. With componentShifter() you can load (with `Vue.ajax`) and render your `Vue template` (html) in your application by dynamic & async `Vue.component()`. You can also add components and run them nested. You can find more information [here](https://github.com/fattihkoca/vuejs-ajax/wiki/Component-Shifter).
 
+***
+
 # Setup
 
 ```npm
@@ -40,6 +42,8 @@ Vue.use(ajax)
 var ajax = require("vuejs-ajax")
 Vue.use(ajax)
 ```
+
+***
 
 # Getting Started
 The general shorthand version is as follows:
@@ -94,6 +98,8 @@ You can find detailed information about the `Methods` [here](https://github.com/
 | [`url`](https://github.com/fattihkoca/vuejs-ajax/wiki/Methods)                             | String           | -       | -                                          |
 | [`urlData`](https://github.com/fattihkoca/vuejs-ajax/wiki/Query-String)                       | Object           | -       | -                                          |
 | [`withCredentials`](https://github.com/fattihkoca/vuejs-ajax/wiki/With-Credentials)       | Boolean          | false   | true, false                                |
+
+***
 
 # License
 [MIT](https://github.com/fattihkoca/vuejs-ajax/blob/master/LICENSE)
