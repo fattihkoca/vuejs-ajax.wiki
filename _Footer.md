@@ -1,1 +1,1 @@
-* [Setup](https://github.com/fattihkoca/vuejs-ajax/wiki/Setup)
+[Vue.js Ajax](https://github.com/fattihkoca/vuejs-ajax)
