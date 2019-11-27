@@ -23,7 +23,7 @@ This setting provides protection against CSRF attacks. You can find more informa
 ### Component Shifter
 There is also `Component Shifter` which solves a different task. With componentShifter() you can load (with `Vue.ajax`) and render your `Vue template` (html) in your application by dynamic & async `Vue.component()`. You can also add components and run them nested. You can find more information [here](https://github.com/fattihkoca/vuejs-ajax/wiki/Component-Shifter).
 
-# Setup (Install and Usage)
+# Setup
 
 ```npm
 npm install vuejs-ajax --save
