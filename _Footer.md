@@ -1,1 +1,1 @@
-* [`Setup`](https://github.com/fattihkoca/vuejs-ajax/wiki/Setup)
+* [Setup](https://github.com/fattihkoca/vuejs-ajax/wiki/Setup)
