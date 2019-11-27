@@ -8,4 +8,5 @@
 * [Query String](https://github.com/fattihkoca/vuejs-ajax/wiki/Query-String)
 * [Event Handlers](https://github.com/fattihkoca/vuejs-ajax/wiki/Event-Handlers)
 * [Response Handling](https://github.com/fattihkoca/vuejs-ajax/wiki/Response-Handling)
+* [CSRF](https://github.com/fattihkoca/vuejs-ajax/wiki/CSRF)
 * [Assets](https://github.com/fattihkoca/vuejs-ajax/wiki/Assets)
