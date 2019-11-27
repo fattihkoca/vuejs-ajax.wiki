@@ -98,4 +98,4 @@ You can find detailed information about the `Methods` [here](https://github.com/
 # License
 [MIT](https://github.com/fattihkoca/vuejs-ajax/blob/master/LICENSE)
 
-Copyright (c) 2018 [Fatih Koca](http://fattih.com)
+Copyright (c) 2019 [Fatih Koca](http://fattih.com)
