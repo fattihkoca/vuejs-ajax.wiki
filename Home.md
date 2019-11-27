@@ -11,7 +11,3 @@ Some examples:
 * One of the most common problems is the problem of sending dublicate requests at the same time. Vue.js Ajax solve it easily: `preventDuplicate: true`. 
 * File uploading with `Ajax` (`XMLHttpRequest`) can sometimes require you to write extra code. But it's very simple to do it with `Vue.js Ajax`: `fileInputs: [FILE_INPUT_ELEMENT_1, FILE_INPUT_ELEMENT_2, ...]`
 * There is also ComponentShifter which solves a different task. With componentShifter() you can load (with `Vue.ajax`) and render your `Vue template` (html) in your application by dynamic & async `Vue.component()`. You can also add components and run them nested.
-
-For getting started:
-* [Setup (Install - Usage)](https://github.com/fattihkoca/vuejs-ajax/wiki/Setup)
-* [Arguments](https://github.com/fattihkoca/vuejs-ajax/wiki/Arguments)
