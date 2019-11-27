@@ -31,3 +31,26 @@ Vue.ajax({
     console.log("Error", response.statusText)
 })
 ```
+
+## Configurations
+
+| Configuration                                 | Type             | Default | Available                                  |
+| --------------------------------------------- | ---------------- | ------- | ------------------------------------------ |
+| [`assets`](https://github.com/fattihkoca/vuejs-ajax/wiki/Assets)                          | String Or Object | -       | -                                          |
+| [`async`](https://github.com/fattihkoca/vuejs-ajax/wiki/Asynchronous)                            | Boolean          | true    | true, false                                |
+| [`cache`](https://github.com/fattihkoca/vuejs-ajax/wiki/Cache)                            | Boolean          | false   | true, false                                |
+| [`complete`](https://github.com/fattihkoca/vuejs-ajax/wiki/Complete)                      | Function         | -       | -                                          |
+| [`csrf`](https://github.com/fattihkoca/vuejs-ajax/wiki/CSRF)                              | Boolean          | true    | true, false                                |
+| [`data`](https://github.com/fattihkoca/vuejs-ajax/wiki/Sending-With-Data)                              | Object           | -       | -                                          |
+| [`fileInputs`](https://github.com/fattihkoca/vuejs-ajax/wiki/File-Uploading)              | Element Object   | -       | Input file upload objects                  |
+| [`hardReloadOnError`](https://github.com/fattihkoca/vuejs-ajax/wiki/Hard-Reload) | Boolean          | false   | true, false                                |
+| [`history`](https://github.com/fattihkoca/vuejs-ajax/wiki/History)                        | Boolean          | false   | true, false                                |
+| [`headers`](https://github.com/fattihkoca/vuejs-ajax/wiki/HTTP-Headers)                        | Object           | -       | -                                          |
+| [`method`](https://github.com/fattihkoca/vuejs-ajax/wiki/Methods)                          | String           | get     | delete, get, head, jsonp, patch, post, put |
+| [`preventDuplicate`](https://github.com/fattihkoca/vuejs-ajax/wiki/Prevent-Duplicate-Requests)     | Boolean          | true    | true, false                                |
+| [`scrollTop`](https://github.com/fattihkoca/vuejs-ajax/wiki/Scroll-Top)                   | Boolean          | false   | true, false                                |
+| [`timeout`](https://github.com/fattihkoca/vuejs-ajax/wiki/Timeout)                        | Integer          | 60000   | Time in milliseconds                       |
+| [`title`](https://github.com/fattihkoca/vuejs-ajax/wiki/Title)                            | String           | -       | -                                          |
+| [`url`](https://github.com/fattihkoca/vuejs-ajax/wiki/Methods)                             | String           | -       | -                                          |
+| [`urlData`](https://github.com/fattihkoca/vuejs-ajax/wiki/Query-String)                       | Object           | -       | -                                          |
+| [`withCredentials`](https://github.com/fattihkoca/vuejs-ajax/wiki/With-Credentials)       | Boolean          | false   | true, false                                |
