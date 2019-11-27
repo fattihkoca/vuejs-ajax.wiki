@@ -13,5 +13,5 @@ Some examples:
 * There is also ComponentShifter which solves a different task. With componentShifter() you can load (with `Vue.ajax`) and render your `Vue template` (html) in your application by dynamic & async `Vue.component()`. You can also add components and run them nested.
 
 For getting started:
-* [Setup (Install - Usage)](/Install)
-* [Arguments](/Arguments)
+* [Setup (Install - Usage)](https://github.com/fattihkoca/vuejs-ajax/wiki/Setup)
+* [Arguments](https://github.com/fattihkoca/vuejs-ajax/wiki/Arguments)
