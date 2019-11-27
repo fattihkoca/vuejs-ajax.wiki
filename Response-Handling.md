@@ -26,6 +26,17 @@ The object in general is the following structure:
 ```javascript
 Vue.ajax.post("http://example.com", {pageNumber: 5})
     .then(function(response) {
-        console.log(response.data)
+        console.log(response.data);
+        console.log(response.status);
     });
 ```
+
+| Response Property | Type             |
+| ----------------- | ---------------- |
+| data              | Object Or String |
+| status            | String           |
+| statusText        | String           |
+| headers           | String           |
+| config            | Object           |
+| xhrStatus         | String           |
+| request           | Object           |
