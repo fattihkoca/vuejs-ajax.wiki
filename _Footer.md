@@ -1,1 +1,1 @@
-[Vue.js Ajax](https://github.com/fattihkoca/vuejs-ajax)
+[Vue.js Ajax Resource](https://github.com/fattihkoca/vuejs-ajax)
