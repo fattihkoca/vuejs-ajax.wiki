@@ -94,3 +94,8 @@ You can find detailed information about the `Methods` [here](https://github.com/
 | [`url`](https://github.com/fattihkoca/vuejs-ajax/wiki/Methods)                             | String           | -       | -                                          |
 | [`urlData`](https://github.com/fattihkoca/vuejs-ajax/wiki/Query-String)                       | Object           | -       | -                                          |
 | [`withCredentials`](https://github.com/fattihkoca/vuejs-ajax/wiki/With-Credentials)       | Boolean          | false   | true, false                                |
+
+# License
+[MIT](LICENSE)
+
+Copyright (c) 2018 [Fatih Koca](http://fattih.com)
