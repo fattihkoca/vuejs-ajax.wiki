@@ -1,4 +1,6 @@
-# Most preferred features:
+**[◀️ BACK TO HOME ](https://github.com/fattihkoca/vuejs-ajax/wiki)**
+
+#### Most preferred features:
 
 * [Methods](https://github.com/fattihkoca/vuejs-ajax/wiki/Methods)
 * [Prevent Duplicate Requests](https://github.com/fattihkoca/vuejs-ajax/wiki/Prevent-Duplicate-Requests)
