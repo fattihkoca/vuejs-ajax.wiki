@@ -1,4 +1,4 @@
-For getting started:
+# Getting started:
 * [Setup (Install - Usage)](https://github.com/fattihkoca/vuejs-ajax/wiki/Setup)
 * [Arguments](https://github.com/fattihkoca/vuejs-ajax/wiki/Arguments)
 * [Methods](https://github.com/fattihkoca/vuejs-ajax/wiki/Methods)
